@@ -1,5 +1,10 @@
 ![](https://raw.githubusercontent.com/canarytrace/documentation/master/docs/Canarytrace_v3.0_num_transparent.png)
 
+** Czech version **
+
+Architektura Canarytrace je založená na dockerizovaných komponentách, které jsou orchestrovány v Kubernetes. Díky tomu lze Canarytrace provozovat v cloudech jako jsou [AWS](https://aws.amazon.com/), [DigitalOcean](https://www.digitalocean.com/), [Google Cloud Engine](https://console.cloud.google.com/), [Azure Cloud](https://azure.microsoft.com/), nebo kdekoli jinde, kde lze provozovat [Kubernetes](https://kubernetes.io/) nebo alespoň [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/).
+Stejně tak lze Canarytrace provozovat v [OpenShiftu](https://www.openshift.com/).
+
 ### 1. Canarytrace
 
 Canarytrace je test stack založený na [https://webdriver.io/](https://webdriver.io/) a využívá hybridního přístupu k testování webových aplikací. Využívá se kombinace selenium a debugovacího portu browseru pro plnou kontrolu nad testovanou aplikací.
