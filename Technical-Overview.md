@@ -1,1 +1,1 @@
-# Documentation for testers
+![](https://raw.githubusercontent.com/canarytrace/documentation/master/docs/Canarytrace_v3.0_transparent.png)
