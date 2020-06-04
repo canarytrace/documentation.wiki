@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/canarytrace/documentation/master/docs/Canarytrace_v3.0_transparent.png)
+![](https://raw.githubusercontent.com/canarytrace/documentation/master/docs/Canarytrace_v3.0_num_transparent.png)
