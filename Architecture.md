@@ -1,29 +1,40 @@
 ![](https://raw.githubusercontent.com/canarytrace/documentation/master/docs/Canarytrace_v3.0_num_transparent.png)
 
-**1. Canarytrace**
+### 1. Canarytrace
 
 Canarytrace je test stack založený na [https://webdriver.io/](https://webdriver.io/) a využívá hybridního přístupu k testování webových aplikací. Využívá se kombinace selenium a debugovacího portu browseru pro plnou kontrolu nad testovanou aplikací.
-Canarytrace je řízen na úrovni infrastruktury pomocí [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/)
+Canarytrace rotuje na úrovni infrastruktury pomocí Kubernetes [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) a díky tomu může běžet v nespočet instancích paralelně a izolovaně od ostatních instancí. 
+Při spuštění dojde k naklonování git repozitáře s monitorovacími skripty a spuštění konkrétního skriptu.
 
-**2. Browser instance**
+**Hlavní zodpovědnosti**
+- Naklonování repozitáře s měřícími skripty
+- Spuštění vybraného skriptu
+- Přístup do prohlížeče během testování frontendu a sbírání nefunkcionálních metrik
+- Assertace funkcionálních požadavků
+- Průběžné odesílání nasbíraných dat do Elasticsearch
 
+Canarytrace nic neměří, tuto zodpovědnost nechává čistě na straně browseru, který se v ten moment stává garantem za správnost dat. Canarytrace řeší pouze logiku sbírání a filtrování nasbíraných dat a následné odesílání k analýze.
+Jedna instance Canarytrace se nikdy nespouští paralelně a to kvůli stálosti prostředí ve kterém měří. Paralelizace se řeší na vyšší úrovni a to pomocí Kubernetes [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/). Canarytrace neodesílá žádné alerty a ani nereaguje na žádné threshlody. Toto deleguje na další komponentu Canarytrace Listener.  
 
-**3. Filebeat & Metricbeat**
-
-
-**4. Elasticsearch cluster**
-
-
-**5. Kibana**
-
-
-**6. Canarytrace Listener**
-
-
-**7. Reporting, Slack, Email**
+### 2. Browser instance
 
 
-**8. GIT**
+### 3. Filebeat & Metricbeat
 
 
-**9. Persistent storage**
+### 4. Elasticsearch cluster
+
+
+### 5. Kibana
+
+
+### 6. Canarytrace Listener
+
+
+### 7. Reporting, Slack, Email
+
+
+### 8. GIT
+
+
+### 9. Persistent storage
