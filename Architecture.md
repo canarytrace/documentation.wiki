@@ -57,10 +57,17 @@ Kibana slouží k prohlížení a vizualizaci dat uložených v Elasticsearch. V
 
 
 ### 6. Canarytrace Listener
+Canarytrace je komponenta, která automatizovaně analyzuje data z Elasticsearch a podle nastavených thresholdů alertuje na výstupní kanály typu slack či email. 
+Canarytrace Listener slouží jako observer a monitoruje zda Canarytrace že běží a odesílá data do Elasticsearch.
+Canarytrace porovnává typ chyb a jejich četnost. Také například monitoruje požadovaný obsah hlaviček v requestech a responsech.
+
+**Hlavní zodpovědnosti**
+- Kontinuálně analyzuje nasbíraná data v Elasticsearch.
+- Alertuje v případě překročení nastavených thresholdů.
 
 
 ### 7. Reporting, Slack, Email
-
+Canarytrace Listener vystavuje kompletní reporty za zvolené období, stejně tak odesílá průběh aktuálně nalezených incidentů do slack channelu `c.service-reporting`
 
 ### 8. GIT
 
