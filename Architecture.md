@@ -67,9 +67,12 @@ Canarytrace porovnává typ chyb a jejich četnost. Také například monitoruje
 
 
 ### 7. Reporting, Slack, Email
-Canarytrace Listener vystavuje kompletní reporty za zvolené období, stejně tak odesílá průběh aktuálně nalezených incidentů do slack channelu `c.service-reporting`
+Canarytrace Listener vystavuje kompletní reporty za zvolené období a za vybraný monitor script, stejně tak odesílá průběh aktuálně nalezených incidentů do slack channelu `c.service-reporting`. Defaultně od slacku posílá mini reporty a na email kompletní reporty.
 
 ### 8. GIT
+V Gitu jsou uložené monitor scripty a konfigurace test stacku Canarytrace.
+Při spuštění Canarytrace dojde k naklonování repozitáře s monitor scripty do běžícího docker containeru.
 
 
 ### 9. Persistent storage
+Canarytrace ukládá attachmenty do persistentního úložiště, například. snímky obrazovky, HAR soubory, kopie vyrenderovaného DOMu pro pozdější analýzu.
