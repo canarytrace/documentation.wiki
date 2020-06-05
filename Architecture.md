@@ -41,7 +41,11 @@ Každý POD s Canarytrace má svůj vlastní POD s Filebeat a Metricbeat.
 
 
 ### 4. Elasticsearch cluster
+[Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/elasticsearch-intro.html) je distribuovaný search and analytics engine a je středobodem test automatizace. Do Elasticsearch se ukládají testreporty, data z browser api, logy a metriky z beats.
+Data z Elasticsearch využívá Kibana pro vizualizaci nasbíraných dat a Canarytrace Listener pro alertování a tvorbu reportů.
 
+**Hlavní zodpovědnosti**
+- Ukládaní dat z 
 
 ### 5. Kibana
 
