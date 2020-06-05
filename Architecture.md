@@ -11,6 +11,8 @@ Canarytrace je test stack založený na [https://webdriver.io/](https://webdrive
 Canarytrace rotuje na úrovni infrastruktury pomocí Kubernetes [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) a díky tomu může běžet v nespočet instancích paralelně a izolovaně od ostatních instancí. 
 Při spuštění dojde k naklonování git repozitáře s monitorovacími skripty a spuštění konkrétního skriptu.
 
+![](https://raw.githubusercontent.com/canarytrace/canarytrace-documentation/master/docs/Canarytrace_v3.1_1_1_transparent_2.png)
+
 **Hlavní zodpovědnosti**
 - Naklonování repozitáře s měřícími skripty
 - Spuštění vybraného skriptu
@@ -22,7 +24,11 @@ Canarytrace nic neměří, tuto zodpovědnost nechává čistě na straně brows
 Jedna instance Canarytrace se nikdy nespouští paralelně a to kvůli stálosti prostředí ve kterém měří. Paralelizace se řeší na vyšší úrovni a to pomocí Kubernetes [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/). Canarytrace neodesílá žádné alerty a ani nereaguje na žádné threshlody. Toto deleguje na další komponentu Canarytrace Listener.  
 
 ### 2. Browser instance
+Docker container s nainstalovanou konkrétní verzí prohlížeče představuje izolovaný prostor s přesně nastavenými resources pro prohlížeč. Je důležité aby měl browser dostatek prostředků a nebyl ovlivňován jinými procesy.
 
+Canarytrace a browser jsou v rámci PODu na localhostu a to umožňuje přistupovat k debug protokolu browseru a využívat jeho API. Výhoda je v tom, že Canarytrace ovládá celý browser a neběží u vnitř a tím neblokuje některé možnosti při automatizovaných testech.
+
+Docker container s instancí browseru obsahuje i VNC server, který umožňuje vizuální kontrolu.
 
 ### 3. Filebeat & Metricbeat
 
