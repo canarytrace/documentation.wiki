@@ -51,6 +51,10 @@ Data z Elasticsearch využívá Kibana pro vizualizaci nasbíraných dat a Canar
 ### 5. Kibana
 Kibana slouží k prohlížení a vizualizaci dat uložených v Elasticsearch. V Kibaně lze data vyhledávat, filtrovat, ukládat vyhledávání, vytvářet reporty, grafy, tabulkové výpisy a vizualizace s vlastní firemní grafikou.
 
+**Hlavní zodpovědnosti**
+- Vyhledávání a analýza dat z testování, měření a z dat z Browser API
+- Vizualizace dat a tvorba reportů.
+
 
 ### 6. Canarytrace Listener
 
