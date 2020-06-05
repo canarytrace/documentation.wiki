@@ -31,6 +31,7 @@ Canarytrace a browser jsou v rámci PODu na localhostu a to umožňuje přistupo
 Docker container s instancí browseru obsahuje i VNC server, který umožňuje vizuální kontrolu.
 
 ### 3. Filebeat & Metricbeat
+[Filebeat](https://www.elastic.co/beats/) a [Metricbeat](https://www.elastic.co/beats/) jsou Lightweight data shippers. Jejich úkolem je sbírat logy (stdout/stderr) a metriky z docker contejnerů. Místo Metricbeat lze použít například AWS CloudWatch.
 
 
 ### 4. Elasticsearch cluster
