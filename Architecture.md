@@ -7,7 +7,7 @@ Stejně tak lze Canarytrace provozovat v [OpenShiftu](https://www.openshift.com/
 
 ### 1. Canarytrace
 
-Canarytrace je test stack založený na [https://webdriver.io/](https://webdriver.io/) a využívá hybridního přístupu k testování webových aplikací. Využívá se kombinace selenium a debugovacího portu browseru pro plnou kontrolu nad testovanou aplikací.
+Canarytrace je test stack založený na [https://webdriver.io/](https://webdriver.io/) a využívá hybridního přístupu k testování webových aplikací. Využívá se kombinace selenium a debugovacího portu browseru pro plnou kontrolu nad testovanou aplikací. Není náhradou za Zabbix nebo Nagios, Canarytrace monitoruje browser na nejvyšší / E2E úrovni.
 Canarytrace rotuje na úrovni infrastruktury pomocí Kubernetes [CronJobu](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) a díky tomu může běžet v nespočet instancích paralelně a izolovaně od ostatních instancí. 
 Při spuštění dojde k naklonování git repozitáře s monitorovacími skripty a spuštění konkrétního skriptu.
 
@@ -45,9 +45,11 @@ Každý POD s Canarytrace má svůj vlastní POD s Filebeat a Metricbeat.
 Data z Elasticsearch využívá Kibana pro vizualizaci nasbíraných dat a Canarytrace Listener pro alertování a tvorbu reportů.
 
 **Hlavní zodpovědnosti**
-- Ukládaní dat z 
+- Ukládání dat z Canarytrace.
+- Ukládání dat z Beats.
 
 ### 5. Kibana
+Kibana slouží k prohlížení a vizualizaci dat uložených v Elasticsearch. V Kibaně lze data vyhledávat, filtrovat, ukládat vyhledávání, vytvářet reporty, grafy, tabulkové výpisy a vizualizace s vlastní firemní grafikou.
 
 
 ### 6. Canarytrace Listener
