@@ -33,6 +33,12 @@ Docker container s instancí browseru obsahuje i VNC server, který umožňuje v
 ### 3. Filebeat & Metricbeat
 [Filebeat](https://www.elastic.co/beats/) a [Metricbeat](https://www.elastic.co/beats/) jsou Lightweight data shippers. Jejich úkolem je sbírat logy (stdout/stderr) a metriky z docker contejnerů. Místo Metricbeat lze použít například AWS CloudWatch.
 
+Každý POD s Canarytrace má svůj vlastní POD s Filebeat a Metricbeat.
+
+**Hlavní zodpovědnosti**
+- Odesílání logů do Elasticsearch
+- Odesílání metric do Elasticsearch
+
 
 ### 4. Elasticsearch cluster
 
