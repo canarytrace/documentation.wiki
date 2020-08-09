@@ -1,5 +1,6 @@
 ![GitHub issues](https://img.shields.io/github/issues/canarytrace/documentation?color=red&style=flat-square) ![GitHub closed issues](https://img.shields.io/github/issues-closed/canarytrace/documentation?color=green&style=flat-square) ![GitHub pull requests](https://img.shields.io/github/issues-pr/canarytrace/documentation?color=green&style=flat-square)
-Stack for functional testing web application and for analyze behavior of web browser.
+
+Canarytrace is a stack for functional testing web application and for analyze behavior of web browser.
 
 ---
 
