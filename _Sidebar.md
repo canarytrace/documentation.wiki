@@ -1,1 +1,4 @@
 - [Docker image](https://hub.docker.com/r/rdpanek/canarytrace-developer)
+- ![GitHub issues](https://img.shields.io/github/issues/canarytrace/documentation?color=red&style=flat-square) 
+- ![GitHub closed issues](https://img.shields.io/github/issues-closed/canarytrace/documentation?color=green&style=flat-square) 
+- ![GitHub pull requests](https://img.shields.io/github/issues-pr/canarytrace/documentation?color=green&style=flat-square)
